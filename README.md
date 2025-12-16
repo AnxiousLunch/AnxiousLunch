@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Umer.
 
-<!--
-**AnxiousLunch/AnxiousLunch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a third-year Computer Science undergraduate passionate about building full-stack web applications and exploring the deeper layers of technology.
 
-Here are some ideas to get you started:
+## About Me
+- Strong interest in full-stack web development (frontend, backend, and everything in between)
+- Fascinated by systems programming, including compilers, operating systems, and low-level concepts
+- Always eager to learn new technologies, improve my skills, and write clean, efficient code
+- Experienced with React, NodeJS, Python, C/C++
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Web development and modern frameworks
+- Systems programming and computer architecture
+- Open-source projects and contributing to the community
+- Algorithms, data structures, and software design
+
+Feel free to check out my repositories—many are personal projects and learning experiments.
+
+Thanks for stopping by!
